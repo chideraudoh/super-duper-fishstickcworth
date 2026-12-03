@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title desc">
+  <title id="title">Cworth Energy solar panels</title>
+  <desc id="desc">Two glossy Cworth solar panels beneath a bright sun.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#cfe8ff"/><stop offset=".62" stop-color="#f4f9ff"/><stop offset="1" stop-color="#dceafb"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff9d9"/><stop offset="1" stop-color="#ffd26e"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#294d78"/><stop offset=".5" stop-color="#102a4b"/><stop offset="1" stop-color="#071a32"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".45"/><stop offset=".48" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#3e87ca" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="frame" x2="0" y2="1"><stop stop-color="#f9fcff"/><stop offset="1" stop-color="#a9bfd5"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="24" stdDeviation="18" flood-color="#18385e" flood-opacity=".23"/></filter>
+    <pattern id="cells" width="66" height="54" patternUnits="userSpaceOnUse"><path d="M0 0H66M0 0V54" fill="none" stroke="#94bce3" stroke-opacity=".54" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="1000" height="700" rx="26" fill="url(#sky)"/>
+  <circle cx="825" cy="145" r="58" fill="url(#sun)"/>
+  <circle cx="825" cy="145" r="83" fill="none" stroke="#ffc965" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M0 442Q228 385 461 439T1000 420V700H0Z" fill="#d8e8f6"/>
+  <path d="M0 493Q230 427 500 481T1000 462V700H0Z" fill="#edf4fa"/>
+  <g filter="url(#shadow)" transform="translate(108 206) skewY(-8)">
+    <g>
+      <rect x="20" y="22" width="388" height="342" rx="10" fill="url(#frame)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#panel)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#cells)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(420 0)">
+      <rect x="20" y="22" width="388" height="342" rx="10" fill="url(#frame)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#panel)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#cells)"/>
+      <rect x="31" y="32" width="366" height="322" rx="4" fill="url(#glass)"/>
+    </g>
+    <path d="M24 378H845M130 393H740" stroke="#728da9" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(58 48)">
+    <path d="M17 0H51L35 17H7L0 45H27L22 60H-17L-6 17Q-2 0 17 0Z" fill="#1683cf"/>
+    <text x="52" y="32" fill="#167cc6" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="800" letter-spacing="1">CWORTH</text>
+    <text x="55" y="54" fill="#15314b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">ENERGY</text>
+  </g>
+</svg>
