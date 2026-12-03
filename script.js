@@ -2,9 +2,10 @@
   const loader = document.querySelector('.page-loader');
   if (loader) {
     const finishLoading = async () => {
+      const eagerImages = Array.from(document.images).filter((image) => image.loading !== 'lazy');
       await Promise.allSettled([
         document.fonts?.ready,
-        ...Array.from(document.images, (image) => image.decode?.())
+        ...eagerImages.map((image) => image.decode?.())
       ]);
       document.body.classList.remove('is-loading');
       loader.classList.add('is-hidden');
